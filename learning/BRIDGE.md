@@ -22,12 +22,12 @@ If the working basis happens to be correct and exactly one copy is in the minori
 
 | Read in Watrous | Use here |
 | --- | --- |
-| ``2.1–2.2, registers, reductions and channels | Each register is one arriving qubit. Its density operator is ρ. The trace over a discarded suffix in the [stopping argument](../science/blocks.md#stopping-inside-a-block) is a reduction. |
-| `2.3, measurements | A POVM gives probabilities. To see what survives an outcome, also specify its state update. The [continue outcome](../science/receiver.md#one-update) uses a single map on a two-dimensional span. |
-| `3.1, binary state discrimination | For diagonal states, half the trace norm of the difference is the TV distance of the diagonal laws. This is the comparison behind the [hidden sign](../science/boundary.md). |
-| `5.1, classical entropy | Use natural logarithms in our bounds. The sampler compares two trial distributions, while the [block proof](../science/blocks.md#from-the-record-to-the-decision) compares two entire records. |
-| `7.1.1, symmetric subspace | On qubits the symmetric basis has one vector per excitation count. Its one-excitation vector is the prefix held in memory. |
-| `7.2.1, uniform spherical and Haar measures | Average the unknown axis once for a whole experiment. A pure product of m copies then averages to the symmetric projection divided by m+1. This limits how much an early record can narrow the axis. |
+| §§2.1–2.2, registers, reductions and channels | Each register is one arriving qubit. Its density operator is ρ. The trace over a discarded suffix in the [stopping argument](../science/blocks.md#stopping-inside-a-block) is a reduction. |
+| §2.3, measurements | A POVM gives probabilities. To see what survives an outcome, also specify its state update. The [continue outcome](../science/receiver.md#one-update) uses a single map on a two-dimensional span. |
+| §3.1, binary state discrimination | For diagonal states, half the trace norm of the difference is the TV distance of the diagonal laws. This is the comparison behind the [hidden sign](../science/boundary.md). |
+| §5.1, classical entropy | Use natural logarithms in our bounds. The sampler compares two trial distributions, while the [block proof](../science/blocks.md#from-the-record-to-the-decision) compares two entire records. |
+| §7.1.1, symmetric subspace | On qubits the symmetric basis has one vector per excitation count. Its one-excitation vector is the prefix held in memory. |
+| §7.2.1, uniform spherical and Haar measures | Average the unknown axis once for a whole experiment. A pure product of m copies then averages to the symmetric projection divided by m+1. This limits how much an early record can narrow the axis. |
 
 ## What remains to prove
 

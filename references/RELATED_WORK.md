@@ -8,7 +8,7 @@ Zhang, Wang and Ying show that the projection outside the symmetric subspace is 
 
 The [adaptive converse](../science/blocks.md) addresses the extra information in *symmetric* records. The direction is common to all groups, so earlier observations can steer later ones. The normalized comparison experiment controls the likelihood of these records even if the allowed false-alarm probability tends to zero arbitrarily slowly.
 
-[Quantum Readout Rank Threshold, `2](https://github.com/GoGoKo699/Quantum-Readout-Rank-Threshold/blob/6e620aadee453168c43dd0a1ad901f8753d01a4f/science/copy-width-crossover.md) already identifies the loss of one leading unit of Fisher information for a fixed number of uncalibrated qubits. Its local limit does not bound the testing power of a sequence of adaptively aligned groups. Its [streaming qutrit method](https://github.com/GoGoKo699/Quantum-Readout-Rank-Threshold/blob/6e620aadee453168c43dd0a1ad901f8753d01a4f/science/streaming-qutrit-readout.md) uses repeated pair tests to preserve a fraction of a multiparameter information matrix.
+[Quantum Readout Rank Threshold, §2](https://github.com/GoGoKo699/Quantum-Readout-Rank-Threshold/blob/6e620aadee453168c43dd0a1ad901f8753d01a4f/science/copy-width-crossover.md) already identifies the loss of one leading unit of Fisher information for a fixed number of uncalibrated qubits. Its local limit does not bound the testing power of a sequence of adaptively aligned groups. Its [streaming qutrit method](https://github.com/GoGoKo699/Quantum-Readout-Rank-Threshold/blob/6e620aadee453168c43dd0a1ad901f8753d01a4f/science/streaming-qutrit-readout.md) uses repeated pair tests to preserve a fraction of a multiparameter information matrix.
 
 ## Counting and storage
 
