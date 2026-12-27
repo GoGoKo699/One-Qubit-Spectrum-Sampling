@@ -1,0 +1,15 @@
+# One-qubit spectrum sampling
+
+An unknown qubit eigenbasis is common to all n independent inputs. The target is a classical sample of the smaller-eigenvalue count. Preserve the order of limits, the full promised interval and the distinction between persistent storage and block size.
+
+- Start with README.md for the rare-event example, then science/README.md for the proof sequence.
+- What is simulated? science/model.md defines total variation error, access and the count theorem.
+- Which operations need coherence? science/receiver.md specifies one local update, exact flag probability, finite guarantee and rolling SWAP comparison.
+- How are pilot samples charged? science/sampler.md proves uniform approximation, exact pure-state silence and classical padding.
+- Why does a small gap matter even with joint measurements? science/boundary.md uses two reflected binomials.
+- Can classical feedback between disjoint groups close the gap? science/blocks.md proves the sharp fixed-cap result, including causal stopping inside a group, for vanishing worst-case false alarms.
+- Which results are inherited? references/RELATED_WORK.md distinguishes unambiguous detection, Schur sampling, rank growth and estimation risk.
+- To study the result, use learning/BRIDGE.md and learning/MILESTONES.md.
+- To reproduce finite checks, use verification/README.md and run python3 verification/check.py with NumPy and SciPy.
+
+The detector uses ideal operations, a persistent qubit and unlimited classical processing. A count sample gives no individual error locations. The results do not claim exact all-input Schur sampling, a tradeoff for fixed nonzero false alarms, or robustness to imperfect quantum storage.
