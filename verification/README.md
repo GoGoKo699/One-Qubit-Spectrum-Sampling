@@ -2,13 +2,14 @@
 
 [Project overview](../README.md) · [Proofs](../science/README.md) · [Python source](check.py)
 
-Run from the repository root with Python 3, NumPy and SciPy. The results below used Python 3.12.16, NumPy 2.3.5 and SciPy 1.17.0.
+Run from the repository root with Python 3, NumPy and SciPy. The original count checks used Python 3.12.16, NumPy 2.3.5 and SciPy 1.17.0.
 
 ```sh
 python3 verification/check.py
+python3 verification/check_schur.py
 ```
 
-The script uses fixed random seeds and evaluates probabilities directly. It exits with an error on a failed check and prints `All finite checks passed.` on success. The absolute tolerance for matrix identities is 1e−12.
+The original script uses fixed random seeds and evaluates probabilities directly. It exits with an error on a failed check and prints `All finite checks passed.` on success. The absolute tolerance for matrix identities is 1e−12.
 
 ## Receiver dynamics
 
@@ -42,3 +43,7 @@ For local parameters 1 and 2, the script compares the two binomial count laws be
 | 100,000 | 0.3829292224 | 0.3773060048 |
 
 The observed gap exceeds 0.004 at each of these three sizes. The [proofs](../science/README.md) address the limiting gap, uniform sampling error and the bound for all adaptive fixed-block receivers. Finite examples alone cannot establish those claims.
+
+## Sampling total spin
+
+[check_schur.py](check_schur.py) compares the multiplicity formula with projections built from Pauli matrices and checks the far-regime transfer and padding. At block lengths one through four it verifies both virtual purifications, the overlap identity and the unbiased vector estimate. It also enumerates records of a pair and a singleton, then uses those same records to simulate two pilot copies. This checks the dependence in the [conditional comparison](../science/schur.md#paying-for-the-pilot-using-the-same-records). These small blocks do not measure the asymptotic memory threshold.

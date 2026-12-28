@@ -17,3 +17,7 @@ For the **binary test**, read the receiver and block arguments together. The exa
 For **spectrum sampling**, start with the count theorem. The receiver supplies the rare branch, and the sampler proves that a paid pilot, a trigger and missing trials can all be accommodated. The reflected experiment proves the matching necessity. Uniform approximation controls every bounded decision based on the count, including tests chosen after data collection.
 
 A group size limit and a storage limit constrain different parts of an experiment. A comparison can extend across many arrivals while retaining only two amplitudes. An arbitrary measurement on a fixed number of copies must finish its comparison when the group ends.
+
+## Changing the requested random variable
+
+[Sampling the spin law](schur.md) compares the second row to the minority count wherever the scaled eigenvalue gap diverges. Near the maximally mixed state a different receiver measures coherent states on growing blocks. A virtual preparation argument controls all exact label probabilities together. The converse uses a decision on the label itself, so it still applies when a count is no longer the goal.

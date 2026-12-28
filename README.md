@@ -26,6 +26,14 @@ If the eigenbasis were supplied, measuring every copy would give a binomial coun
 
 The sampler uses one persistent qubit, classical feedback and a linear number of ideal local operations. It returns a count and does not locate individual errors. If the promise allows eigenvalues too close to equality, [hiding one sign](science/boundary.md) rules out uniform simulation even with unrestricted quantum storage.
 
+## What if the target is total spin?
+
+A spin measurement has its own random output even at equal eigenvalues. For two maximally mixed qubits it reports the singlet with probability 1/4. An ordered minority count equals one with probability 1/2. The count obstruction above cannot answer the spin question.
+
+For a consumed stream of independent identical qubits, [sampling the full spin law](science/schur.md) to vanishing uniform TV error is possible exactly when the allowed quantum dimension tends to infinity, however slowly. One qubit suffices on the promised intervals exactly when $`\sqrt n\,g_n\to\infty`$. The construction uses the counter away from equal eigenvalues. Near equality it measures growing blocks and computes the final distribution from classical descriptions.
+
+[Schur Sampling Memory](https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/main/science/iid.md) proves necessity. For Bloch lengths zero and $`2/\sqrt n`$ with one hidden uniform axis and equal priors, every fixed memory dimension falls strictly short of the collective success of 0.71942248 in the limit. This single decision rules out a uniform sampler. The full distributional guarantee comes from the construction.
+
 ## Read and reproduce
 
 - [Scientific guide](science/README.md) and [assumptions](science/model.md)
@@ -37,6 +45,7 @@ With Python 3, NumPy and SciPy, run from the repository root
 
 ```sh
 python3 verification/check.py
+python3 verification/check_schur.py
 ```
 
 ## Purpose and contact

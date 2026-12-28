@@ -12,4 +12,6 @@ An unknown qubit eigenbasis is common to all n independent inputs. The target is
 - To study the result, use learning/BRIDGE.md and learning/MILESTONES.md.
 - To reproduce finite checks, use verification/README.md and run python3 verification/check.py with NumPy and SciPy.
 
-The detector uses ideal operations, a persistent qubit and unlimited classical processing. A count sample gives no individual error locations. The results do not claim exact all-input Schur sampling, a tradeoff for fixed nonzero false alarms, or robustness to imperfect quantum storage.
+The count detector uses ideal operations, a persistent qubit and unlimited classical processing. A count sample gives no individual error locations. The results do not claim exact all-input Schur sampling, a tradeoff for fixed nonzero false alarms, or robustness to imperfect quantum storage.
+
+For consumed independent copies, science/schur.md gives the full total-spin sampler, the arbitrarily slow memory growth threshold and the one-qubit interval criterion. The test proving necessity is in Schur-Sampling-Memory. Run python3 verification/check_schur.py for finite checks.
