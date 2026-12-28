@@ -1,6 +1,6 @@
-# From one unknown qubit to a spectrum count
+# From one unknown qubit to count and spin laws
 
-The first ten milestones connect a single state to a statistical experiment. The next twenty follow the receiver and two distinct limits on what measurements can do. The longer second phase leaves room for both the sampling threshold and the proof about adaptive blocks.
+The first ten milestones connect a single state to a measurement and its output law. The next twenty build a receiver, locate the limits of adaptive blocks and follow the same source to a second target, total spin. The longer second phase explains why one memory qubit can suffice for both targets far from degeneracy and what changes near it.
 
 Use the [notation bridge](BRIDGE.md) alongside [John Watrous, *The Theory of Quantum Information* (2018)][book]. Section numbers below point to the book for foundations. Each project link leads to the argument that builds on them.
 
@@ -50,7 +50,7 @@ Build on M08. Vanishing relative entropy gives vanishing total variation by Pins
 
 **M10 · What would success mean for a single receiver?**
 
-Bring M03, M04, M07 and M08 together. One procedure must work for every axis and every p from zero to (1−gₙ)/2, using only the promised gap and n. Distinguish uniform convergence of count laws from exact silence at p = 0 and from the weaker task of deciding whether to alarm. [§§2.3, 3.1][book] · [Problem and guarantees](../science/model.md)
+Bring M03, M04, M07 and M08 together. One procedure must work for every axis and every p from zero to (1−gₙ)/2, using only the promised gap and n. Distinguish uniform convergence of count laws from exact silence at p = 0 and from the weaker task of deciding whether to alarm. Use M05 to compare the law of a two-copy count with the singlet probability. [§§2.3, 3.1][book] · [Problem and guarantees](../science/model.md) · [Two-copy comparison](BRIDGE.md#two-ways-to-read-the-same-pair)
 
 ## Phase 2 · Narrative and innovation
 
@@ -118,28 +118,30 @@ Use M03, M15 and M22. The alternative contains the identical pure product with w
 
 Use M06 and M23 to sum one eigenvalue per Dicke vector. A block of size k has nonsymmetric probability (k−1)p to first order. Repeating full blocks gives limiting power 1−exp(−λ(1−1/b)). The remaining question is whether adaptive use of symmetric outcomes improves this. [§7.1.1][book] · [Attaining test](../science/blocks.md#the-symmetric-test)
 
-**M25 · How do we compare adaptive histories without biasing block choices?**
+**M25 · How much can adaptive histories teach us about the axis?**
 
-Build on M04 and M24. Supply a normalized symmetric input each time the receiver chooses a block size. Conditioning the entire experiment on symmetric outcomes could favor particular size sequences. Local normalization instead yields a lower bound on real miss probability along every history. [§§2.3, 7.1.1][book] · [Comparison experiment](../science/blocks.md#a-normalized-comparison-experiment)
+Build on M04, M07 and M24. Supply a normalized symmetric state each time the receiver chooses a block size. Pull the resulting measurements back to positive effects on m pure copies. Their Haar average bounds the posterior density relative to Haar by m+1. Explain why conditioning the whole experiment on symmetric outcomes could bias block choices. [§§2.3, 7.1.1, 7.2.1][book] · [Comparison experiment](../science/blocks.md#a-normalized-comparison-experiment) · [Posterior bound](../science/blocks.md#how-concentrated-can-the-axis-posterior-become)
 
-**M26 · How precisely can a record locate the hidden axis?**
+**M26 · Can a nearly impossible outcome reveal the impurity?**
 
-Combine M07 and M25. Pull the comparison measurements back to positive effects on m pure copies. Their Haar average bounds the posterior density relative to Haar by m+1. This controls even the histories that produce highly focused axis estimates. [§§7.1.1, 7.2.1][book] · [Posterior bound](../science/blocks.md#how-concentrated-can-the-axis-posterior-become)
+Use M06 and M25 to factor a symmetric effect’s pure-state amplitude into linear forms. Small overlaps can cause large likelihood ratios, but the posterior cap controls the average logarithm. Show why the resulting relative entropy of order p per block stays bounded over the record. M09 transfers vanishing false alarms to the comparison experiment. [§§3.1, 5.1, 7.2.1][book] · [Likelihood estimate](../science/blocks.md#relative-entropy-for-one-more-measurement) · [Decision bound](../science/blocks.md#from-the-record-to-the-decision)
 
-**M27 · Can a nearly impossible outcome reveal the impurity?**
+**M27 · Can the receiver gain by stopping within a block?**
 
-Use M06 and M26 to analyze a rank-one symmetric effect. Factor its pure-state amplitude into linear forms. Small overlaps can cause large likelihood ratios, but the posterior cap controls the average logarithm. This gives a per-block relative entropy bound of order p for fixed b and λ. [§§5.1, 7.2.1][book] · [Likelihood estimate](../science/blocks.md#relative-entropy-for-one-more-measurement)
+Extend M25 and M26 to a comparison block of size b whose unused suffix is traced out. Charge only the lengths actually requested. The accumulated second-order cost vanishes, preserving the M24 power bound. Contrast that fixed block limit with the growing comparisons made by the single qubit in M15. [§§2.1–2.3][book] · [Stopping argument](../science/blocks.md#stopping-inside-a-block)
 
-**M28 · Why do small false alarms stay small after adaptation?**
+### Sampling total spin
 
-Combine M09, M25 and M27. Sum conditional relative entropies along the comparison record to obtain a bounded total. Passing to the alarm bit transfers vanishing null probability to the comparison experiment. The resulting Haar-average power bound also limits worst-axis power. [§§3.1, 5.1][book] · [Decision bound](../science/blocks.md#from-the-record-to-the-decision)
+**M28 · When can a minority count stand in for a spin label?**
 
-**M29 · Can the receiver gain by stopping within a block?**
+Use M05, M08 and M22. For total spin j, the shorter Schur row has length n/2−j. Compare its probabilities with the binomial count far from degeneracy. Explain how to turn the count into a legal row in every run and why a two-copy example warns against assuming exact equality. [§§3.1, 7.1][book] · [Two-copy comparison](BRIDGE.md#two-ways-to-read-the-same-pair) · [Spin sampler](../science/schur.md)
 
-Extend M25 and M28 to a comparison block of size b whose unused suffix is traced out. Compare each possible prefix with the real product input, then charge only the lengths actually requested. The accumulated second-order cost vanishes, preserving the same power bound. [§§2.1–2.3][book] · [Stopping argument](../science/blocks.md#stopping-inside-a-block)
+**M29 · What can a small block preserve near the maximally mixed state?**
 
-**M30 · What advantage does one persistent qubit establish?**
+Combine M04, M07 and M14. Measure a block’s spin and a direction in that spin space. Keep the classical description of the corresponding spin coherent state. Use the variance of the square root of the block state to bound the overlap loss across many blocks. Explain how a pilot selects a regime and how to account for the copies it consumes. [§§2.2–2.3, 7.2][book] · [Selecting the regime](../science/schur.md#a-pilot-selects-the-measurement) · [Product bound](../science/schur.md#why-the-block-descriptions-suffice)
 
-Join M16, M22, M23, M24 and M29. One qubit can remain coherent over growing blocks and reach the unrestricted rare-event limit. Every fixed block cap with only classical links loses power at vanishing worst-case false alarms. Distinguish this separation from the spectral threshold for count simulation, and explain why neither result specifies finite-sample optimality or a tradeoff at fixed positive false-alarm probability. [§§2.3, 3.1][book] · [Scope](../science/model.md) · [Block theorem](../science/blocks.md) · [Research context](../references/RELATED_WORK.md)
+**M30 · Which memory costs depend on the requested law?**
+
+Join M08, M22 and M27–M29. Reflection rules out an ordered count even collectively when √n gₙ stays bounded along a subsequence. For spin, a strict loss on a common-axis test rules out every fixed memory there. Explain why a diverging dimension suffices, why one qubit suffices when √n gₙ diverges, and why matching an alarm rate alone cannot certify either sampler. [§§3.1, 7.1–7.2][book] · [Count obstruction](../science/boundary.md) · [Full spin law](../science/schur.md) · [Test and converse](https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/main/science/iid.md)
 
 [book]: https://cs.uwaterloo.ca/~watrous/TQI/

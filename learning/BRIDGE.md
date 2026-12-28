@@ -34,3 +34,23 @@ If the working basis happens to be correct and exactly one copy is in the minori
 The three-copy example gives a way to compare amplitudes. It does not yet give an accurate count. Follow the [sampler](../science/sampler.md) to see why rare outcomes need coherent comparisons while larger populations allow direct readout. Classical padding accounts for the inputs spent deciding which regime applies.
 
 The [block proof](../science/blocks.md) faces the opposite question. A sequence of apparently uninformative outcomes might still identify the axis. The proof bounds the likelihood of a whole record even after such adaptation. Finally, [reflection](../science/boundary.md) removes only the sign of the axis and exhibits a loss no amount of memory can repair.
+
+## Two ways to read the same pair
+
+For M10 and M28–M30, take two maximally mixed qubits. A detector given a basis can count occurrences of its second vector. A weak Schur measurement instead reports total spin. Express its answer as the length of the shorter row, one minus the spin for this pair. Use Watrous §§2.3 and 7.1 to compute both distributions.
+
+| Report | Basis count | Shorter row |
+| --- | --- | --- |
+| 0 | 1/4 | 3/4 |
+| 1 | 1/2 | 1/4 |
+| 2 | 1/4 | 0 |
+
+The triplet occupies three dimensions and the singlet one. All four dimensions carry equal weight. This gives the right column directly. Rotating both qubits together preserves the spin sectors even away from the maximally mixed state.
+
+For many copies, let the shorter row be $`n/2-j`$ for total spin $`j`$. Far enough from equal eigenvalues its law approaches that of the minority count in total variation. This is where the one-qubit receiver enters the [spin construction](../science/schur.md). Near equal eigenvalues, a new measurement processes blocks. In each spin space rotate a highest-weight vector through all directions. As in Watrous §7.2, the average projector is the identity divided by the dimension. Multiplying by that dimension gives a measurement with a direction as outcome.
+
+The direction, spin and an index specifying which copy of that spin space was observed describe a pure block state. The receiver keeps just those descriptions between blocks. It also uses them to estimate the source for the positions spent on the pilot. With unlimited classical computation it can now sample the spin law of a known product of block states and estimated pilot states. No physical sample is returned.
+
+Why does replacing a block work? Imagine preparing its recorded state again. The proof bounds how much this changes the input after averaging over the outcomes. The key term is the variance of the square root of the original block state in each recorded vector. At the maximally mixed state the square root is scalar and all these variances vanish. Nearby, the [product overlap estimate](../science/schur.md#why-the-block-descriptions-suffice) keeps the total error small over all blocks.
+
+Watrous §3.1 gives a way to check necessity. Any accurate spin sampler would also reproduce a decision based on the spin. The [common-axis test](https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/main/science/iid.md) finds a strict loss for every fixed quantum dimension near equal eigenvalues. The converse uses one decision. The construction controls every event in the spin law.

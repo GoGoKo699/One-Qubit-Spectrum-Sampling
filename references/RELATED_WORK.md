@@ -24,6 +24,12 @@ The [simulator](../science/sampler.md) uses the familiar direction pilot. It con
 
 Two other one-qubit memory applications illustrate why the output matters. [Quantum Purification Memory](https://github.com/GoGoKo699/Quantum-Purification-Memory/blob/b1593edecc18080125c512b78cd61353dc9d5eef/science/stream.md) uses a learned frame to improve an eigenvector at known spectrum. [Quantum Superresolution Memory](https://github.com/GoGoKo699/Quantum-Superresolution-Memory/blob/86bb6b5ff003d04b2659218c6d0e7f0fd32edbca/science/receiver.md) preserves a decision between optical scenes. Neither task asks for a sample of the smaller-eigenvalue count over a whole interval.
 
+## Sampling the spin distribution itself
+
+The [spin sampler](../science/schur.md) uses the exact spin probabilities in Acharya and Guţă and bounds the positive excess over the binomial uniformly where the scaled gap diverges. In the complementary regime, a covariant measurement supplies a record for each small block. The proof compares a virtual preparation with the original product, including the cost of the pilot. Only classical probabilities of known states are computed at the end.
+
+The [arbitrary-input streaming bounds](https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/0bcf511548242cd8c58e5e072ea125b714c630ad/science/streaming.md) do not exclude a bounded memory on identical copies. The [consumed-copy test](https://github.com/GoGoKo699/Schur-Sampling-Memory/blob/main/science/iid.md) supplies that exclusion using the information retained over repeated compressions. Its axis is shared across all copies.
+
 ## Bibliography
 
 | Source | Relevant result or section |
